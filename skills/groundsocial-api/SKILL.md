@@ -81,8 +81,8 @@ composites are metered by the work done and usually cost far less than their lis
 
 `{"error": {"code", "message", "hint", "retryable", "docs_url", "request_id"}}`. Branch on `code`, use `hint` to correct the request,
 retry only when `retryable` is true and after `Retry-After`. `402` means credits or a key's spend cap ran out: tell
-your person instead of looking for another key. Some endpoints are `beta`; a few X endpoints (search, full replies,
-followers) are not switched on and answer `503`, uncharged.
+your person instead of looking for another key. Some endpoints are `beta`; an endpoint that is
+temporarily unavailable answers `503` and is not charged.
 
 ## Research skills in this repo
 
