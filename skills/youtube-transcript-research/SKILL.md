@@ -29,14 +29,14 @@ This skill reads public data through the [Groundsocial](https://groundsocial.dev
   Groundsocial MCP server (`https://api.groundsocial.dev/mcp`) is connected. Call the tool with the same name as the
   endpoint id below (dots become underscores) and the same parameters.
 - **Otherwise use REST.** Needs `GROUNDSOCIAL_API_KEY` (100 free credits at
-  https://groundsocial.dev/app/sign-in?new=1, or see the `groundsocial-api` skill for agent self-signup). Define:
+  https://groundsocial.dev/app/sign-in?new=1, set by the user as an environment variable, never in repo files; agent signup only with the user's explicit OK, see the `groundsocial-api` skill). Define:
 
 ```bash
 gs() { curl -sS -G "https://api.groundsocial.dev$1" -H "Authorization: Bearer $GROUNDSOCIAL_API_KEY" "${@:2}"; }
 # usage: gs /v1/reddit/search/posts --data-urlencode "q=my product" -d sort=new
 ```
 
-Errors come back as `{"error": {"code", "message", "hint", "retryable"}}`. Follow the `hint`; failed calls are not
+Errors come back as `{"error": {"code", "message", "hint", "retryable"}}`. Use the `hint` to correct the request; failed calls are not
 charged. Tell the user before a run that will cost more than about 200 credits.
 
 ## Workflow
