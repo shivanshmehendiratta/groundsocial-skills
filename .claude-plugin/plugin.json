@@ -1,7 +1,7 @@
 {
   "name": "groundsocial-skills",
-  "version": "1.0.0",
-  "description": "Social media research skills for AI agents on the Groundsocial API: brand mentions, competitor audits, creator vetting, subreddit research, TikTok trends, YouTube transcripts and comment mining.",
+  "version": "1.1.0",
+  "description": "Nineteen social media research workflows on public data from 82 platforms: viral outliers, Reddit pain points, competitor ad teardowns, influencer shortlists, app review insights, trend radar, launch buzz, lead signals, hashtag and music trends, Telegram channels, brand mentions, creator vetting and more.",
   "author": {
     "name": "Groundsocial",
     "url": "https://groundsocial.dev"
@@ -15,8 +15,11 @@
     "reddit",
     "tiktok",
     "youtube",
+    "instagram",
     "influencer",
     "social-listening",
+    "ad-library",
+    "trends",
     "groundsocial"
   ],
   "mcpServers": {

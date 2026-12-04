@@ -6,13 +6,28 @@
   },
   "metadata": {
     "description": "Social media research skills for AI agents, powered by the Groundsocial API",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "groundsocial-skills",
-      "description": "Brand mention scans, competitor social audits, creator vetting, subreddit research, TikTok trend scans, YouTube transcript research and comment mining on public data from 80+ platforms.",
-      "source": "./"
+      "description": "Nineteen social media research workflows on public data from 82 platforms: viral outliers, Reddit pain points, competitor ad teardowns, influencer shortlists, app review insights, trend radar, launch buzz, lead signals, hashtag and music trends, Telegram channels, brand mentions, creator vetting and more.",
+      "source": "./",
+      "version": "1.1.0",
+      "category": "research",
+      "keywords": [
+        "social-media",
+        "research",
+        "reddit",
+        "tiktok",
+        "youtube",
+        "instagram",
+        "influencer",
+        "social-listening",
+        "ad-library",
+        "trends",
+        "groundsocial"
+      ]
     }
   ]
 }

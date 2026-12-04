@@ -86,5 +86,19 @@ followers) are not switched on and answer `503`, uncharged.
 
 ## Research skills in this repo
 
-`brand-mention-scan`, `competitor-social-audit`, `creator-vetting`, `subreddit-research`, `tiktok-trend-scan`,
-`youtube-transcript-research`, `comment-mining`.
+Discovery and trends: `viral-outlier-finder`, `trend-radar`, `tiktok-trend-scan`, `hashtag-research`,
+`music-trend-tracker`, `cross-platform-digest`. Listening and research: `brand-mention-scan`,
+`reddit-pain-point-miner`, `subreddit-research`, `comment-mining`, `youtube-transcript-research`,
+`app-review-insights`, `launch-buzz-tracker`, `telegram-channel-monitor`. Competitors and creators:
+`competitor-ad-teardown`, `competitor-social-audit`, `influencer-shortlist`, `creator-vetting`. Growth:
+`lead-signals`.
+
+## Endpoints
+
+Generated from the live catalogue (https://api.groundsocial.dev/v1/platforms) by `scripts/validate.py --write`. Metered calls charge for the work done, usually well under the maximum.
+
+| Endpoint | MCP tool | Method and path | Credits |
+|---|---|---|---|
+| `reddit.search.posts` | `reddit_search_posts` | `GET /v1/reddit/search/posts` | 2 |
+| `youtube.video.transcript` | `youtube_video_transcript` | `GET /v1/youtube/videos/{id}/transcript` | 2 |
+| `reddit.subreddit.batch` | `reddit_subreddit_batch` | `POST /v1/reddit/subreddits/batch` | 5 |

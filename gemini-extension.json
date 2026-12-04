@@ -1,0 +1,14 @@
+{
+  "name": "groundsocial-skills",
+  "version": "1.1.0",
+  "description": "Social media research skills and the Groundsocial MCP server: public data from Reddit, X, TikTok, Instagram, YouTube, Telegram, ad libraries, app stores and 70+ more platforms.",
+  "contextFileName": "AGENTS.md",
+  "mcpServers": {
+    "groundsocial": {
+      "httpUrl": "https://api.groundsocial.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer $GROUNDSOCIAL_API_KEY"
+      }
+    }
+  }
+}
